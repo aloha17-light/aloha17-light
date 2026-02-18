@@ -13,34 +13,4 @@
 
 ---
 
-## 🛠️ Tech Stack
-
-### 💻 Languages
-- Python
-- SQL
-- JavaScript (Basics)
-
-### ⚙️ Backend & Frameworks
-- Flask
-- FastAPI
-- Django
-- REST APIs
-- Pydantic
-
-### 🗄️ Databases
-- MySQL
-- SQLite
-
-### 🤖 AI / NLP
-- spaCy
-- Vector Similarity
-- Google Gemini API
-- Machine Learning Basics
-
-### 🐳 DevOps & Tools
-- Docker
-- Git & GitHub
-- Nginx
-- Gunicorn
-- Uvicorn
 
