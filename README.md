@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kshitish Kumar Behera</h1>
-<h3 align="center">Python Backend Developer | AI Enthusiast | System Builder</h3>
+<h3 align="center">Python Developer | AI Enthusiast | System Builder</h3>
 
 ---
 
